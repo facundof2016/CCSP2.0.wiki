@@ -1,4 +1,4 @@
-Welcome to the CCSP2.0 wiki! This wiki describes the overall coding logic for CCSP 2.0 and provides two video examples of producing CCS predictions with CCSP 2.o.
+Welcome to the CCSP2.0 wiki! This wiki describes the overall coding logic for CCSP2.0 and provides two video examples of producing CCS predictions with CCSP 2.o.
 
 ![CCSP 2 0 Logo File](https://user-images.githubusercontent.com/22593272/183507755-02baef2f-ab3e-4b2d-a180-694e9cf0043d.png)
 
