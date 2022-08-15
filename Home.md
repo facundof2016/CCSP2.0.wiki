@@ -4,7 +4,7 @@ Welcome to the CCSP2.0 wiki! This wiki describes the overall coding logic for CC
 
 
 ***
-
+# CCSP Illustrated Workflow
 
 In general, the major steps of Collision Cross Section Predictor 2.0 can be broken into: (a) Data Preparation, (b) Model Training, (c) Model Simplification [optional], (d) Model Validation, and (e) Model Application. Graphical illustrations of each step are below.
 
