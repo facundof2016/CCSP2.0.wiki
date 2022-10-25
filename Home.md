@@ -1,4 +1,4 @@
-Welcome to the CCSP2.0 wiki! This wiki describes the overall coding logic for CCSP 2.0.
+Welcome to the CCSP 2.0 wiki! This wiki describes the overall coding logic for CCSP 2.0.
 
 ![CCSP 2 0 Logo File](https://user-images.githubusercontent.com/22593272/183507755-02baef2f-ab3e-4b2d-a180-694e9cf0043d.png)
 
@@ -29,7 +29,7 @@ In general, the major steps of Collision Cross Section Predictor 2.0 can be brok
 (e) MD for the target molecules are used with the SVR model of choice to predict their CCS values, which are then used as input to filtering algorithms. Predicted CCS values can also be used to populate databases for new sets of compounds. 
 
 ***
-# Making CCS Predictions with CCSP2.0.
+# Making CCS Predictions with CCSP 2.0.
 
 This code is open-access and grants an advanced user much flexibility, but the default options and built-in prompts should help make the process intuitive for people newer to coding as well. The user only needs to have two or three Excel workbooks to make their predictions. To build a model, we need to train an algorithm with known pairs of inputs and outputs. In our case, we need a list of compounds with known structural representations and experimental CCS values for the desired adduct type. For example, to build a model to predict [M-H]- CCS values, we'd need a training data set of known [M-H]- molecules. We'll use cross-validation with these compounds to estimate how well the model is working, but cross-validation can offer overly optimistic results because it aggregates results across the entire training set to build a model. To obtain a better estimate of model accuracy, we'll need a test set that the model was not exposed to during training. This test set will also require us to know each compound's structural representation and experimental CCS, since we'll be comparing the predicted CCS to the experimentally-measured CCS to evaluate performance. Finally, once we are satisfied with the model quality, we supply the model with a workbook containing only the structures of the target compounds--we cannot supply the experimental CCS values here, since we are using CCSP to predict those!
 
